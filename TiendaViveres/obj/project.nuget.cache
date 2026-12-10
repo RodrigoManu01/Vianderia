@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "dgSpecHash": "RaYKmzMqjf4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Rodrigo\\Desktop\\Proyecto Backend\\TiendaViveres\\TiendaViveres\\TiendaViveres.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Rodrigo\\.nuget\\packages\\automapper\\17.0.0\\automapper.17.0.0.nupkg.sha512",
+    "C:\\Users\\Rodrigo\\.nuget\\packages\\automapper.extensions.microsoft.dependencyinjection\\12.0.1\\automapper.extensions.microsoft.dependencyinjection.12.0.1.nupkg.sha512",
+    "C:\\Users\\Rodrigo\\.nuget\\packages\\microsoft.entityframeworkcore.tools\\11.0.1\\microsoft.entityframeworkcore.tools.11.0.1.nupkg.sha512",
+    "C:\\Users\\Rodrigo\\.nuget\\packages\\microsoft.identitymodel.abstractions\\8.14.0\\microsoft.identitymodel.abstractions.8.14.0.nupkg.sha512",
+    "C:\\Users\\Rodrigo\\.nuget\\packages\\microsoft.identitymodel.jsonwebtokens\\8.14.0\\microsoft.identitymodel.jsonwebtokens.8.14.0.nupkg.sha512",
+    "C:\\Users\\Rodrigo\\.nuget\\packages\\microsoft.identitymodel.logging\\8.14.0\\microsoft.identitymodel.logging.8.14.0.nupkg.sha512",
+    "C:\\Users\\Rodrigo\\.nuget\\packages\\microsoft.identitymodel.tokens\\8.14.0\\microsoft.identitymodel.tokens.8.14.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1608",
+      "level": "Warning",
+      "message": "Se detectó una versión del paquete fuera de la restricción de dependencia: AutoMapper.Extensions.Microsoft.DependencyInjection 12.0.1 requiere AutoMapper (= 12.0.1), pero la versión AutoMapper 17.0.0 ya se resolvió.",
+      "projectPath": "C:\\Users\\Rodrigo\\Desktop\\Proyecto Backend\\TiendaViveres\\TiendaViveres\\TiendaViveres.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Rodrigo\\Desktop\\Proyecto Backend\\TiendaViveres\\TiendaViveres\\TiendaViveres.csproj",
+      "libraryId": "AutoMapper",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

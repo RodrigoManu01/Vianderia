@@ -1,0 +1,24 @@
+﻿@model TiendaViveres.DTOs.CategoriaDTO
+
+@{
+    ViewData["Title"] = "Eliminar Categoría";
+}
+
+<h1 class="mb-4">Eliminar Categoría</h1>
+
+<div class="alert alert-warning">
+    ¿Estás seguro de que querés eliminar <strong>@Model.Nombre</strong>?
+</div>
+<dl class="row">
+    <dt class="col-sm-3">Nombre</dt>
+    <dd class="col-sm-9">@Model.Nombre</dd>
+    <dt class="col-sm-3">Descripción</dt>
+    <dd class="col-sm-9">@Model.Descripcion</dd>
+</dl>
+
+<div class="d-flex gap-2 mt-3">
+    <form asp-action="DeleteConfirmed" asp-route-id="@Model.Id">
+        <button type="submit" class="btn btn-danger">Eliminar</button>
+        <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+    </form>
+</div>

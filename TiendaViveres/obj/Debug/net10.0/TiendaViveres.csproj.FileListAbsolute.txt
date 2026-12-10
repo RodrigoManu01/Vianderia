@@ -1,0 +1,14 @@
+C:\Users\Rodrigo\Desktop\Proyecto Backend\TiendaViveres\TiendaViveres\obj\Debug\net10.0\TiendaViveres.csproj.AssemblyReference.cache
+C:\Users\Rodrigo\Desktop\Proyecto Backend\TiendaViveres\TiendaViveres\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+C:\Users\Rodrigo\Desktop\Proyecto Backend\TiendaViveres\TiendaViveres\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+C:\Users\Rodrigo\Desktop\Proyecto Backend\TiendaViveres\TiendaViveres\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+C:\Users\Rodrigo\Desktop\Proyecto Backend\TiendaViveres\TiendaViveres\obj\Debug\net10.0\HotReload\browser-tools-key.public.json
+C:\Users\Rodrigo\Desktop\Proyecto Backend\TiendaViveres\TiendaViveres\obj\Debug\net10.0\HotReload\browser-tools-key.private.json
+C:\Users\Rodrigo\Desktop\Proyecto Backend\TiendaViveres\TiendaViveres\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Rodrigo\Desktop\Proyecto Backend\TiendaViveres\TiendaViveres\obj\Debug\net10.0\TiendaViveres.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rodrigo\Desktop\Proyecto Backend\TiendaViveres\TiendaViveres\obj\Debug\net10.0\TiendaViveres.AssemblyInfoInputs.cache
+C:\Users\Rodrigo\Desktop\Proyecto Backend\TiendaViveres\TiendaViveres\obj\Debug\net10.0\TiendaViveres.AssemblyInfo.cs
+C:\Users\Rodrigo\Desktop\Proyecto Backend\TiendaViveres\TiendaViveres\obj\Debug\net10.0\TiendaViveres.csproj.CoreCompileInputs.cache
+C:\Users\Rodrigo\Desktop\Proyecto Backend\TiendaViveres\TiendaViveres\obj\Debug\net10.0\TiendaViveres.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Rodrigo\Desktop\Proyecto Backend\TiendaViveres\TiendaViveres\obj\Debug\net10.0\TiendaViveres.RazorAssemblyInfo.cache
+C:\Users\Rodrigo\Desktop\Proyecto Backend\TiendaViveres\TiendaViveres\obj\Debug\net10.0\TiendaViveres.RazorAssemblyInfo.cs
